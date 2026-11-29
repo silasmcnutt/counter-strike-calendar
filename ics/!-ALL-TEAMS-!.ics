@@ -3,13 +3,4 @@ VERSION:2.0
 PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-BEGIN:VEVENT
-UID:cs2-match-2400208@counter-strike-calendar
-DTSTAMP:20261129T070929Z
-DTSTART:20261115T080000Z
-DTEND:20261115T110000Z
-SUMMARY:Spirit vs FURIA (0-3)
-DESCRIPTION:Format: BO5\nStatus: Completed\nFinal score: Spirit 0 - FURIA 3\nMap scores:\n- Ancient: Spirit 11 - FURIA 13\n- Dust2: Spirit 5 - FURIA 13\n- Mirage: Spirit 8 - FURIA 13
-LOCATION:BLAST Rivals 2026 Season 2
-END:VEVENT
 END:VCALENDAR
