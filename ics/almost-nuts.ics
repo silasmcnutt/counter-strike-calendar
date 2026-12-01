@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400913@counter-strike-calendar
-DTSTAMP:20261130T211545Z
+DTSTAMP:20261201T104356Z
 DTSTART:20261201T020000Z
 DTEND:20261201T050000Z
-SUMMARY:Marsborne vs Almost Nuts
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Marsborne vs Almost Nuts (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Marsborne 2 - Almost Nuts 0\nMap scores:\n- Mirage: Marsborne 13 - Almost Nuts 5\n- Inferno: Marsborne 13 - Almost Nuts 5
 LOCATION:ESEA Advanced Season 59 North America
 END:VEVENT
 END:VCALENDAR

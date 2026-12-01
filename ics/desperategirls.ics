@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400897@counter-strike-calendar
-DTSTAMP:20261130T211545Z
+DTSTAMP:20261201T104356Z
 DTSTART:20261128T181000Z
 DTEND:20261128T211000Z
 SUMMARY:IDKName vs DesperateGirls (2-0)
@@ -14,9 +14,9 @@ LOCATION:CIS Esports League CyberClash Women Season 1
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400898@counter-strike-calendar
-DTSTAMP:20261130T211545Z
-DTSTART:20261129T170926Z
-DTEND:20261129T200926Z
+DTSTAMP:20261201T104356Z
+DTSTART:20261129T150000Z
+DTEND:20261129T180000Z
 SUMMARY:El macaron vs DesperateGirls (2-0)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: El macaron 2 - DesperateGirls 0\nMap scores:\n- Ancient: El macaron 16 - DesperateGirls 13\n- Cache: El macaron 13 - DesperateGirls 8
 LOCATION:CIS Esports League CyberClash Women Season 1
