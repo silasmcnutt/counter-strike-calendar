@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Counter Strike Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2400758@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T072000Z
+DTEND:20261202T102000Z
+SUMMARY:Spirit vs Astralis (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Spirit 2 - Astralis 0\nMap scores:\n- Ancient: Spirit 13 - Astralis 4\n- Mirage: Spirit 13 - Astralis 11
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+END:VCALENDAR

@@ -3,4 +3,58 @@ VERSION:2.0
 PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2400757@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T040000Z
+DTEND:20261202T070000Z
+SUMMARY:BETBOOM vs Nemiga (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: BETBOOM 1 - Nemiga 2\nMap scores:\n- Inferno: BETBOOM 13 - Nemiga 6\n- Nuke: BETBOOM 5 - Nemiga 13\n- Dust2: BETBOOM 8 - Nemiga 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400756@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T040000Z
+DTEND:20261202T070000Z
+SUMMARY:Falcons vs 100 Thieves (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Falcons 2 - 100 Thieves 1\nMap scores:\n- Cache: Falcons 13 - 100 Thieves 4\n- Mirage: Falcons 11 - 100 Thieves 13\n- Nuke: Falcons 13 - 100 Thieves 6
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400759@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T071500Z
+DTEND:20261202T101500Z
+SUMMARY:MOUZ vs FUT (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: MOUZ 0 - FUT 2\nMap scores:\n- Ancient: MOUZ 5 - FUT 13\n- Mirage: MOUZ 9 - FUT 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400758@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T072000Z
+DTEND:20261202T102000Z
+SUMMARY:Spirit vs Astralis (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Spirit 2 - Astralis 0\nMap scores:\n- Ancient: Spirit 13 - Astralis 4\n- Mirage: Spirit 13 - Astralis 11
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400762@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T113000Z
+DTEND:20261202T143000Z
+SUMMARY:FURIA vs Ninjas in Pyjamas
+DESCRIPTION:Format: BO3\nStatus: Scheduled
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400763@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T113000Z
+DTEND:20261202T143000Z
+SUMMARY:Aurora vs 1win
+DESCRIPTION:Format: BO3\nStatus: Scheduled
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
 END:VCALENDAR

@@ -4,26 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400421@counter-strike-calendar
-DTSTAMP:20261201T104356Z
-DTSTART:20261117T144024Z
-DTEND:20261117T174024Z
-SUMMARY:fnatic vs 100 Thieves (1-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: fnatic 1 - 100 Thieves 2\nMap scores:\n- Ancient: fnatic 13 - 100 Thieves 5\n- Dust2: fnatic 10 - 100 Thieves 13\n- Inferno: fnatic 7 - 100 Thieves 13
-LOCATION:PGL Cluj-Napoca 2027 Closed Qualifier
-END:VEVENT
-BEGIN:VEVENT
-UID:cs2-match-2400423@counter-strike-calendar
-DTSTAMP:20261201T104356Z
-DTSTART:20261117T171100Z
-DTEND:20261117T201100Z
-SUMMARY:magic vs fnatic (0-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: magic 0 - fnatic 2\nMap scores:\n- Inferno: magic 5 - fnatic 13\n- Nuke: magic 7 - fnatic 13
-LOCATION:PGL Cluj-Napoca 2027 Closed Qualifier
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400701@counter-strike-calendar
-DTSTAMP:20261201T104356Z
+DTSTAMP:20261202T104333Z
 DTSTART:20261130T064839Z
 DTEND:20261130T094839Z
 SUMMARY:fnatic vs BRUTE (1-0)
@@ -32,9 +14,9 @@ LOCATION:ROG JOURNEY Winter 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400703@counter-strike-calendar
-DTSTAMP:20261201T104356Z
-DTSTART:20261130T172601Z
-DTEND:20261130T202601Z
+DTSTAMP:20261202T104333Z
+DTSTART:20261130T144000Z
+DTEND:20261130T174000Z
 SUMMARY:fnatic vs Alliance (2-1)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: fnatic 2 - Alliance 1\nMap scores:\n- Inferno: fnatic 11 - Alliance 13\n- Anubis: fnatic 13 - Alliance 10\n- Ancient: fnatic 13 - Alliance 8
 LOCATION:ROG JOURNEY Winter 2026

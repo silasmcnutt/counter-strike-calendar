@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400261@counter-strike-calendar
-DTSTAMP:20261201T104356Z
-DTSTART:20261117T171413Z
-DTEND:20261117T201413Z
-SUMMARY:Hype Tech vs The Last Resort (2-0)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Hype Tech 2 - The Last Resort 0\nMap scores:\n- Nuke: Hype Tech 13 - The Last Resort 11\n- Cache: Hype Tech 13 - The Last Resort 9
-LOCATION:CCT 2026 Europe Series 14
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400264@counter-strike-calendar
-DTSTAMP:20261201T104356Z
+DTSTAMP:20261202T104333Z
 DTSTART:20261118T162621Z
 DTEND:20261118T192621Z
 SUMMARY:BAKS vs The Last Resort (2-0)

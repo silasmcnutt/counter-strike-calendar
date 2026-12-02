@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "cs2-match-2400757",
+    "start": "2026-12-02T04:00:00.000Z",
+    "end": "2026-12-02T07:00:00.000Z",
+    "summary": "BETBOOM vs Nemiga (1-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: BETBOOM 1 - Nemiga 2\nMap scores:\n- Inferno: BETBOOM 13 - Nemiga 6\n- Nuke: BETBOOM 5 - Nemiga 13\n- Dust2: BETBOOM 8 - Nemiga 13",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "BETBOOM",
+      "Nemiga"
+    ]
+  },
+  {
+    "id": "cs2-match-2400756",
+    "start": "2026-12-02T04:00:00.000Z",
+    "end": "2026-12-02T07:00:00.000Z",
+    "summary": "Falcons vs 100 Thieves (2-1)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Falcons 2 - 100 Thieves 1\nMap scores:\n- Cache: Falcons 13 - 100 Thieves 4\n- Mirage: Falcons 11 - 100 Thieves 13\n- Nuke: Falcons 13 - 100 Thieves 6",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Falcons",
+      "100 Thieves"
+    ]
+  },
+  {
+    "id": "cs2-match-2400759",
+    "start": "2026-12-02T07:15:00.000Z",
+    "end": "2026-12-02T10:15:00.000Z",
+    "summary": "MOUZ vs FUT (0-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: MOUZ 0 - FUT 2\nMap scores:\n- Ancient: MOUZ 5 - FUT 13\n- Mirage: MOUZ 9 - FUT 13",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "MOUZ",
+      "FUT"
+    ]
+  },
+  {
+    "id": "cs2-match-2400758",
+    "start": "2026-12-02T07:20:00.000Z",
+    "end": "2026-12-02T10:20:00.000Z",
+    "summary": "Spirit vs Astralis (2-0)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Spirit 2 - Astralis 0\nMap scores:\n- Ancient: Spirit 13 - Astralis 4\n- Mirage: Spirit 13 - Astralis 11",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Spirit",
+      "Astralis"
+    ]
+  },
+  {
+    "id": "cs2-match-2400762",
+    "start": "2026-12-02T11:30:00.000Z",
+    "end": "2026-12-02T14:30:00.000Z",
+    "summary": "FURIA vs Ninjas in Pyjamas",
+    "description": "Format: BO3\nStatus: Scheduled",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "FURIA",
+      "Ninjas in Pyjamas"
+    ]
+  },
+  {
+    "id": "cs2-match-2400763",
+    "start": "2026-12-02T11:30:00.000Z",
+    "end": "2026-12-02T14:30:00.000Z",
+    "summary": "Aurora vs 1win",
+    "description": "Format: BO3\nStatus: Scheduled",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Aurora",
+      "1win"
+    ]
+  }
+]

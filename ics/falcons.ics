@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Counter Strike Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2400756@counter-strike-calendar
+DTSTAMP:20261202T104333Z
+DTSTART:20261202T040000Z
+DTEND:20261202T070000Z
+SUMMARY:Falcons vs 100 Thieves (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Falcons 2 - 100 Thieves 1\nMap scores:\n- Cache: Falcons 13 - 100 Thieves 4\n- Mirage: Falcons 11 - 100 Thieves 13\n- Nuke: Falcons 13 - 100 Thieves 6
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+END:VCALENDAR
