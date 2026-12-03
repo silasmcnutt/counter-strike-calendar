@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400892@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261130T191000Z
 DTEND:20261130T221000Z
 SUMMARY:TTG vs OldBoys FR (2-0)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: TTG 2 - OldBoys FR 0\nMap scores:\n- Dust2: TTG 13 - OldBoys FR 7\n- Cache: TTG 13 - OldBoys FR 7
+LOCATION:ESEA Advanced Season 59 Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401063@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261202T150000Z
+DTEND:20261202T180000Z
+SUMMARY:TTG vs Falcons Force (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: TTG 1 - Falcons Force 2\nMap scores:\n- Ancient: TTG 5 - Falcons Force 13\n- Anubis: TTG 13 - Falcons Force 7\n- Nuke: TTG 9 - Falcons Force 13
 LOCATION:ESEA Advanced Season 59 Europe
 END:VEVENT
 END:VCALENDAR

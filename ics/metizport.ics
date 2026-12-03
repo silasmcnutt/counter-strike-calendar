@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400523@counter-strike-calendar
-DTSTAMP:20261202T104333Z
-DTSTART:20261118T154038Z
-DTEND:20261118T184038Z
-SUMMARY:Phantom vs Metizport (1-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Phantom 1 - Metizport 2\nMap scores:\n- Ancient: Phantom 13 - Metizport 7\n- Inferno: Phantom 13 - Metizport 16\n- Nuke: Phantom 11 - Metizport 13
-LOCATION:Tipsport RUSH Brno 2026
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400527@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261120T220816Z
 DTEND:20261121T010816Z
 SUMMARY:SINNERS vs Metizport (2-0)
@@ -23,11 +14,29 @@ LOCATION:Tipsport RUSH Brno 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400712@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261202T110000Z
 DTEND:20261202T140000Z
-SUMMARY:Envy vs Metizport
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Envy vs Metizport (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Envy 2 - Metizport 0\nMap scores:\n- Inferno: Envy 13 - Metizport 5\n- Ancient: Envy 13 - Metizport 6
+LOCATION:ROG JOURNEY Winter 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400714@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261202T142000Z
+DTEND:20261202T172000Z
+SUMMARY:Metizport vs Inner Circle (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Metizport 2 - Inner Circle 0\nMap scores:\n- Cache: Metizport 13 - Inner Circle 6\n- Mirage: Metizport 13 - Inner Circle 7
+LOCATION:ROG JOURNEY Winter 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400715@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261202T184500Z
+DTEND:20261202T214500Z
+SUMMARY:Metizport vs Nexus (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Metizport 0 - Nexus 2\nMap scores:\n- Mirage: Metizport 10 - Nexus 13\n- Inferno: Metizport 9 - Nexus 13
 LOCATION:ROG JOURNEY Winter 2026
 END:VEVENT
 END:VCALENDAR

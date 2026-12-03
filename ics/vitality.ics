@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Counter Strike Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2400760@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261202T093000Z
+DTEND:20261202T123000Z
+SUMMARY:Vitality vs G2 (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Vitality 1 - G2 2\nMap scores:\n- Mirage: Vitality 13 - G2 5\n- Dust2: Vitality 7 - G2 13\n- Inferno: Vitality 11 - G2 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400769@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261203T104459Z
+DTEND:20261203T134459Z
+SUMMARY:Vitality vs Astralis (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Vitality 2 - Astralis 0\nMap scores:\n- Cache: Vitality 16 - Astralis 13\n- Dust2: Vitality 16 - Astralis 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Counter Strike Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2400761@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261202T092500Z
+DTEND:20261202T122500Z
+SUMMARY:Legacy vs Natus Vincere (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Legacy 0 - Natus Vincere 2\nMap scores:\n- Ancient: Legacy 13 - Natus Vincere 16\n- Mirage: Legacy 2 - Natus Vincere 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400767@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261203T071000Z
+DTEND:20261203T101000Z
+SUMMARY:BETBOOM vs Legacy (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: BETBOOM 1 - Legacy 2\nMap scores:\n- Cache: BETBOOM 11 - Legacy 13\n- Nuke: BETBOOM 13 - Legacy 9\n- Ancient: BETBOOM 10 - Legacy 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+END:VCALENDAR

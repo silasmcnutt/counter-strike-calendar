@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400797@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261124T044624Z
 DTEND:20261124T074624Z
 SUMMARY:Feistein vs Elusive (1-2)
@@ -14,7 +14,7 @@ LOCATION:CROSSFIRE Season 7
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400873@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261126T042749Z
 DTEND:20261126T072749Z
 SUMMARY:Elusive vs Villainous (2-1)
@@ -23,11 +23,20 @@ LOCATION:CROSSFIRE Season 7
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400907@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261201T010000Z
 DTEND:20261201T040000Z
 SUMMARY:FarmVille vs Elusive (1-2)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: FarmVille 1 - Elusive 2\nMap scores:\n- Inferno: FarmVille 13 - Elusive 8\n- Ancient: FarmVille 8 - Elusive 13\n- Cache: FarmVille 10 - Elusive 13
+LOCATION:CROSSFIRE Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401067@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261203T010000Z
+DTEND:20261203T040000Z
+SUMMARY:Elusive vs Overtake Sector (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Elusive 2 - Overtake Sector 1\nMap scores:\n- Anubis: Elusive 10 - Overtake Sector 13\n- Cache: Elusive 13 - Overtake Sector 10\n- Ancient: Elusive 13 - Overtake Sector 10
 LOCATION:CROSSFIRE Season 7
 END:VEVENT
 END:VCALENDAR

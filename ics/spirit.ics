@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400758@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261202T072000Z
 DTEND:20261202T102000Z
 SUMMARY:Spirit vs Astralis (2-0)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Spirit 2 - Astralis 0\nMap scores:\n- Ancient: Spirit 13 - Astralis 4\n- Mirage: Spirit 13 - Astralis 11
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400764@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261203T035527Z
+DTEND:20261203T065527Z
+SUMMARY:Spirit vs Nemiga (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Spirit 2 - Nemiga 0\nMap scores:\n- Cache: Spirit 13 - Nemiga 8\n- Nuke: Spirit 16 - Nemiga 12
 LOCATION:PGL Major Singapore 2026
 END:VEVENT
 END:VCALENDAR

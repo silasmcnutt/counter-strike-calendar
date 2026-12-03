@@ -48,11 +48,47 @@
     ]
   },
   {
+    "id": "cs2-match-2400761",
+    "start": "2026-12-02T09:25:00.000Z",
+    "end": "2026-12-02T12:25:00.000Z",
+    "summary": "Legacy vs Natus Vincere (0-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Legacy 0 - Natus Vincere 2\nMap scores:\n- Ancient: Legacy 13 - Natus Vincere 16\n- Mirage: Legacy 2 - Natus Vincere 13",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Legacy",
+      "Natus Vincere"
+    ]
+  },
+  {
+    "id": "cs2-match-2400760",
+    "start": "2026-12-02T09:30:00.000Z",
+    "end": "2026-12-02T12:30:00.000Z",
+    "summary": "Vitality vs G2 (1-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Vitality 1 - G2 2\nMap scores:\n- Mirage: Vitality 13 - G2 5\n- Dust2: Vitality 7 - G2 13\n- Inferno: Vitality 11 - G2 13",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Vitality",
+      "G2"
+    ]
+  },
+  {
+    "id": "cs2-match-2400763",
+    "start": "2026-12-02T11:40:00.000Z",
+    "end": "2026-12-02T14:40:00.000Z",
+    "summary": "Aurora vs 1win (0-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Aurora 0 - 1win 2\nMap scores:\n- Cache: Aurora 17 - 1win 19\n- Anubis: Aurora 11 - 1win 13",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Aurora",
+      "1win"
+    ]
+  },
+  {
     "id": "cs2-match-2400762",
-    "start": "2026-12-02T11:30:00.000Z",
-    "end": "2026-12-02T14:30:00.000Z",
-    "summary": "FURIA vs Ninjas in Pyjamas",
-    "description": "Format: BO3\nStatus: Scheduled",
+    "start": "2026-12-02T13:00:00.000Z",
+    "end": "2026-12-02T16:00:00.000Z",
+    "summary": "FURIA vs Ninjas in Pyjamas (2-0)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: FURIA 2 - Ninjas in Pyjamas 0\nMap scores:\n- Ancient: FURIA 13 - Ninjas in Pyjamas 11\n- Inferno: FURIA 13 - Ninjas in Pyjamas 11",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "FURIA",
@@ -60,15 +96,87 @@
     ]
   },
   {
-    "id": "cs2-match-2400763",
-    "start": "2026-12-02T11:30:00.000Z",
-    "end": "2026-12-02T14:30:00.000Z",
-    "summary": "Aurora vs 1win",
-    "description": "Format: BO3\nStatus: Scheduled",
+    "id": "cs2-match-2400765",
+    "start": "2026-12-03T03:55:06.006Z",
+    "end": "2026-12-03T06:55:06.006Z",
+    "summary": "MOUZ vs 100 Thieves (2-1)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: MOUZ 2 - 100 Thieves 1\nMap scores:\n- Dust2: MOUZ 13 - 100 Thieves 9\n- Mirage: MOUZ 5 - 100 Thieves 13\n- Inferno: MOUZ 13 - 100 Thieves 6",
     "location": "PGL Major Singapore 2026",
     "teams": [
-      "Aurora",
+      "MOUZ",
+      "100 Thieves"
+    ]
+  },
+  {
+    "id": "cs2-match-2400764",
+    "start": "2026-12-03T03:55:27.378Z",
+    "end": "2026-12-03T06:55:27.378Z",
+    "summary": "Spirit vs Nemiga (2-0)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Spirit 2 - Nemiga 0\nMap scores:\n- Cache: Spirit 13 - Nemiga 8\n- Nuke: Spirit 16 - Nemiga 12",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Spirit",
+      "Nemiga"
+    ]
+  },
+  {
+    "id": "cs2-match-2400766",
+    "start": "2026-12-03T06:28:44.427Z",
+    "end": "2026-12-03T09:28:44.427Z",
+    "summary": "FUT vs G2 (2-0)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: FUT 2 - G2 0\nMap scores:\n- Dust2: FUT 13 - G2 4\n- Mirage: FUT 13 - G2 6",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "FUT",
+      "G2"
+    ]
+  },
+  {
+    "id": "cs2-match-2400767",
+    "start": "2026-12-03T07:10:00.000Z",
+    "end": "2026-12-03T10:10:00.000Z",
+    "summary": "BETBOOM vs Legacy (1-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: BETBOOM 1 - Legacy 2\nMap scores:\n- Cache: BETBOOM 11 - Legacy 13\n- Nuke: BETBOOM 13 - Legacy 9\n- Ancient: BETBOOM 10 - Legacy 13",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "BETBOOM",
+      "Legacy"
+    ]
+  },
+  {
+    "id": "cs2-match-2400768",
+    "start": "2026-12-03T08:25:00.000Z",
+    "end": "2026-12-03T11:25:00.000Z",
+    "summary": "Falcons vs 1win (0-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Falcons 0 - 1win 2\nMap scores:\n- Mirage: Falcons 11 - 1win 13\n- Anubis: Falcons 14 - 1win 16",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Falcons",
       "1win"
+    ]
+  },
+  {
+    "id": "cs2-match-2400769",
+    "start": "2026-12-03T10:44:59.575Z",
+    "end": "2026-12-03T13:44:59.575Z",
+    "summary": "Vitality vs Astralis (2-0)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Vitality 2 - Astralis 0\nMap scores:\n- Cache: Vitality 16 - Astralis 13\n- Dust2: Vitality 16 - Astralis 13",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "Vitality",
+      "Astralis"
+    ]
+  },
+  {
+    "id": "cs2-match-2400770",
+    "start": "2026-12-03T11:23:43.205Z",
+    "end": "2026-12-03T14:23:43.205Z",
+    "summary": "FURIA vs Natus Vincere (2-1)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: FURIA 2 - Natus Vincere 1\nMap scores:\n- Ancient: FURIA 11 - Natus Vincere 13\n- Inferno: FURIA 13 - Natus Vincere 10\n- Mirage: FURIA 13 - Natus Vincere 2",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "FURIA",
+      "Natus Vincere"
     ]
   }
 ]

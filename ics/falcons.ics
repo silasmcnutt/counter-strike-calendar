@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400756@counter-strike-calendar
-DTSTAMP:20261202T104333Z
+DTSTAMP:20261203T145843Z
 DTSTART:20261202T040000Z
 DTEND:20261202T070000Z
 SUMMARY:Falcons vs 100 Thieves (2-1)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Falcons 2 - 100 Thieves 1\nMap scores:\n- Cache: Falcons 13 - 100 Thieves 4\n- Mirage: Falcons 11 - 100 Thieves 13\n- Nuke: Falcons 13 - 100 Thieves 6
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400768@counter-strike-calendar
+DTSTAMP:20261203T145843Z
+DTSTART:20261203T082500Z
+DTEND:20261203T112500Z
+SUMMARY:Falcons vs 1win (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Falcons 0 - 1win 2\nMap scores:\n- Mirage: Falcons 11 - 1win 13\n- Anubis: Falcons 14 - 1win 16
 LOCATION:PGL Major Singapore 2026
 END:VEVENT
 END:VCALENDAR
