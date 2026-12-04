@@ -5,11 +5,29 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400763@counter-strike-calendar
-DTSTAMP:20261203T145843Z
+DTSTAMP:20261204T085550Z
 DTSTART:20261202T114000Z
 DTEND:20261202T144000Z
 SUMMARY:Aurora vs 1win (0-2)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Aurora 0 - 1win 2\nMap scores:\n- Cache: Aurora 17 - 1win 19\n- Anubis: Aurora 11 - 1win 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400771@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T133500Z
+DTEND:20261203T163500Z
+SUMMARY:Aurora vs Ninjas in Pyjamas (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Aurora 1 - Ninjas in Pyjamas 2\nMap scores:\n- Mirage: Aurora 9 - Ninjas in Pyjamas 13\n- Dust2: Aurora 13 - Ninjas in Pyjamas 7\n- Nuke: Aurora 6 - Ninjas in Pyjamas 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400779@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261204T113000Z
+DTEND:20261204T143000Z
+SUMMARY:Aurora vs 100 Thieves
+DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:PGL Major Singapore 2026
 END:VEVENT
 END:VCALENDAR

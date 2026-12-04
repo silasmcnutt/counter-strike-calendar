@@ -5,10 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400958@counter-strike-calendar
-DTSTAMP:20261203T145843Z
-DTSTART:20261203T220000Z
-DTEND:20261204T010000Z
-SUMMARY:paiN vs RED Canids Academy
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T215559Z
+DTEND:20261204T005559Z
+SUMMARY:paiN vs RED Canids Academy (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: paiN 2 - RED Canids Academy 1\nMap scores:\n- Mirage: paiN 11 - RED Canids Academy 13\n- Dust2: paiN 13 - RED Canids Academy 7\n- Cache: paiN 13 - RED Canids Academy 5
+LOCATION:ESL Challenger League Season 52 South America Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400968@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261204T220000Z
+DTEND:20261205T010000Z
+SUMMARY:Isurus vs RED Canids Academy
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 South America Cup 4
 END:VEVENT

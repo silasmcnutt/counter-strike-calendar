@@ -5,10 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400991@counter-strike-calendar
-DTSTAMP:20261203T145843Z
+DTSTAMP:20261204T085550Z
 DTSTART:20261204T020000Z
 DTEND:20261204T050000Z
-SUMMARY:Club 333 vs Without a Roof
+SUMMARY:Club 333 vs Without a Roof (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Club 333 0 - Without a Roof 2\nMap scores:\n- Dust2: Club 333 1 - Without a Roof 13\n- Mirage: Club 333 8 - Without a Roof 13
+LOCATION:ESL Challenger League Season 52 North America Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400999@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:EMPIRE vs Club 333
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 North America Cup 4
 END:VEVENT

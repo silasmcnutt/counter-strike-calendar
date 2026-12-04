@@ -5,10 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400932@counter-strike-calendar
-DTSTAMP:20261203T145843Z
+DTSTAMP:20261204T085550Z
 DTSTART:20261203T140000Z
 DTEND:20261203T170000Z
-SUMMARY:Kaleido vs TaiChangGu1
+SUMMARY:Kaleido vs TaiChangGu1 (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Kaleido 2 - TaiChangGu1 0\nMap scores:\n- Ancient: Kaleido 13 - TaiChangGu1 8\n- Mirage: Kaleido 13 - TaiChangGu1 3
+LOCATION:ESL Challenger League Season 52 Asia-Pacific Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401018@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:YOTA vs TaiChangGu1
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Asia-Pacific Cup 4
 END:VEVENT

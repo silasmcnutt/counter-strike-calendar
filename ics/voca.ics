@@ -5,10 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400984@counter-strike-calendar
-DTSTAMP:20261203T145843Z
+DTSTAMP:20261204T085550Z
 DTSTART:20261204T020000Z
 DTEND:20261204T050000Z
-SUMMARY:Voca vs Wanted Goons
+SUMMARY:Voca vs Wanted Goons (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Voca 2 - Wanted Goons 0\nMap scores:\n- Anubis: Voca 13 - Wanted Goons 3\n- Ancient: Voca 13 - Wanted Goons 4
+LOCATION:ESL Challenger League Season 52 North America Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400992@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:Voca vs DETONATE
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 North America Cup 4
 END:VEVENT

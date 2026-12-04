@@ -5,10 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400936@counter-strike-calendar
-DTSTAMP:20261203T145843Z
-DTSTART:20261203T140000Z
-DTEND:20261203T170000Z
-SUMMARY:Morningstar vs Revenge
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T135749Z
+DTEND:20261203T165749Z
+SUMMARY:Morningstar vs Revenge (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Morningstar 2 - Revenge 0\nMap scores:\n- Mirage: Morningstar 13 - Revenge 0\n- Dust2: Morningstar 13 - Revenge 9
+LOCATION:ESL Challenger League Season 52 Asia-Pacific Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401020@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261204T140000Z
+DTEND:20261204T170000Z
+SUMMARY:Revenge vs bLight blue
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Asia-Pacific Cup 4
 END:VEVENT

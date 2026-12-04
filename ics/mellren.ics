@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Counter Strike Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2401042@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T140000Z
+DTEND:20261203T170000Z
+SUMMARY:mellren vs NT (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: mellren 2 - NT 1\nMap scores:\n- Ancient: mellren 12 - NT 16\n- Dust2: mellren 13 - NT 11\n- Mirage: mellren 13 - NT 5
+LOCATION:ESL Challenger League Season 52 Europe Cup 13
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401049@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Acend vs mellren (1-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Acend 1 - mellren 0
+LOCATION:ESL Challenger League Season 52 Europe Cup 13
+END:VEVENT
+END:VCALENDAR

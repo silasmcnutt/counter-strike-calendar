@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400407@counter-strike-calendar
-DTSTAMP:20261203T145843Z
+DTSTAMP:20261204T085550Z
 DTSTART:20261120T090000Z
 DTEND:20261120T120000Z
 SUMMARY:Balkan Outlaws vs FORZE Reload (0-2)
@@ -14,7 +14,7 @@ LOCATION:European Pro League Series 10
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400409@counter-strike-calendar
-DTSTAMP:20261203T145843Z
+DTSTAMP:20261204T085550Z
 DTSTART:20261121T090000Z
 DTEND:20261121T120000Z
 SUMMARY:Balkan Outlaws vs ex-INOX (0-2)
@@ -23,11 +23,20 @@ LOCATION:European Pro League Series 10
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401041@counter-strike-calendar
-DTSTAMP:20261203T145843Z
-DTSTART:20261203T140000Z
-DTEND:20261203T170000Z
-SUMMARY:Acend vs Balkan Outlaws
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T135904Z
+DTEND:20261203T165904Z
+SUMMARY:Acend vs Balkan Outlaws (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Acend 2 - Balkan Outlaws 0\nMap scores:\n- Cache: Acend 16 - Balkan Outlaws 12\n- Anubis: Acend 13 - Balkan Outlaws 7
+LOCATION:ESL Challenger League Season 52 Europe Cup 13
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401050@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T180000Z
+DTEND:20261203T210000Z
+SUMMARY:Balkan Outlaws vs NT (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Balkan Outlaws 1 - NT 2\nMap scores:\n- Cache: Balkan Outlaws 13 - NT 10\n- Mirage: Balkan Outlaws 7 - NT 13\n- Dust2: Balkan Outlaws 7 - NT 13
 LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 END:VCALENDAR

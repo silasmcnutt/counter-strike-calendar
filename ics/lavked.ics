@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401038@counter-strike-calendar
-DTSTAMP:20261203T145843Z
-DTSTART:20261203T140000Z
-DTEND:20261203T170000Z
-SUMMARY:Lavked vs Inner Circle Academy
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T135450Z
+DTEND:20261203T165450Z
+SUMMARY:Lavked vs Inner Circle Academy (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lavked 0 - Inner Circle Academy 2\nMap scores:\n- Mirage: Lavked 11 - Inner Circle Academy 13\n- Cache: Lavked 3 - Inner Circle Academy 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 13
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401046@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261203T175944Z
+DTEND:20261203T205944Z
+SUMMARY:MOUZ NXT vs Lavked (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: MOUZ NXT 2 - Lavked 0\nMap scores:\n- Nuke: MOUZ NXT 13 - Lavked 5\n- Mirage: MOUZ NXT 13 - Lavked 8
 LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 END:VCALENDAR

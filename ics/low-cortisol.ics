@@ -5,10 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400960@counter-strike-calendar
-DTSTAMP:20261203T145843Z
+DTSTAMP:20261204T085550Z
 DTSTART:20261203T220000Z
 DTEND:20261204T010000Z
-SUMMARY:Turma do Pagode vs Low Cortisol
+SUMMARY:Turma do Pagode vs Low Cortisol (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Turma do Pagode 2 - Low Cortisol 1\nMap scores:\n- Nuke: Turma do Pagode 5 - Low Cortisol 13\n- Ancient: Turma do Pagode 13 - Low Cortisol 7\n- Dust2: Turma do Pagode 13 - Low Cortisol 11
+LOCATION:ESL Challenger League Season 52 South America Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400969@counter-strike-calendar
+DTSTAMP:20261204T085550Z
+DTSTART:20261204T220000Z
+DTEND:20261205T010000Z
+SUMMARY:MEIA NOITE vs Low Cortisol
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 South America Cup 4
 END:VEVENT
