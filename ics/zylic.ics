@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400938@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261203T095815Z
 DTEND:20261203T125815Z
 SUMMARY:Zylic vs Animus Victoria (2-0)
@@ -14,11 +14,11 @@ LOCATION:ESL Challenger League Season 52 Oceania Cup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400939@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261204T100000Z
 DTEND:20261204T130000Z
-SUMMARY:Abyssal vs Zylic
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Abyssal vs Zylic (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Abyssal 2 - Zylic 0\nMap scores:\n- Inferno: Abyssal 13 - Zylic 2\n- Dust2: Abyssal 13 - Zylic 6
 LOCATION:ESL Challenger League Season 52 Oceania Cup 4
 END:VEVENT
 END:VCALENDAR

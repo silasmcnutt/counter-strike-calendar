@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400448@counter-strike-calendar
-DTSTAMP:20261204T085550Z
-DTSTART:20261120T152443Z
-DTEND:20261120T182443Z
-SUMMARY:Luminosity vs BIG (2-1)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Luminosity 2 - BIG 1\nMap scores:\n- Ancient: Luminosity 4 - BIG 13\n- Inferno: Luminosity 13 - BIG 9\n- Cache: Luminosity 13 - BIG 3
-LOCATION:Stake Ranked Episode 6
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400449@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261120T202442Z
 DTEND:20261120T232442Z
 SUMMARY:Sangal vs Luminosity (1-3)

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400917@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261204T090000Z
 DTEND:20261204T120000Z
-SUMMARY:Lilmix vs Minkens finest
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Lilmix vs Minkens finest (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lilmix 1 - Minkens finest 2\nMap scores:\n- Mirage: Lilmix 16 - Minkens finest 19\n- Ancient: Lilmix 13 - Minkens finest 3\n- Anubis: Lilmix 11 - Minkens finest 13
 LOCATION:Svenska Elitserien Fall 2026 Finals
 END:VEVENT
 END:VCALENDAR

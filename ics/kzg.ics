@@ -5,10 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400942@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261204T100000Z
 DTEND:20261204T130000Z
-SUMMARY:KZG vs Ground Zero
+SUMMARY:KZG vs Ground Zero (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: KZG 0 - Ground Zero 2\nMap scores:\n- Mirage: KZG 6 - Ground Zero 13\n- Nuke: KZG 7 - Ground Zero 13
+LOCATION:ESL Challenger League Season 52 Oceania Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400943@counter-strike-calendar
+DTSTAMP:20261204T185707Z
+DTSTART:20261205T100000Z
+DTEND:20261205T130000Z
+SUMMARY:Animus Victoria vs KZG
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Oceania Cup 4
 END:VEVENT

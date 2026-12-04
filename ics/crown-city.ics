@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400919@counter-strike-calendar
-DTSTAMP:20261204T085550Z
-DTSTART:20261204T120000Z
-DTEND:20261204T150000Z
-SUMMARY:Kappa Bar vs Crown City
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+DTSTAMP:20261204T185707Z
+DTSTART:20261204T134500Z
+DTEND:20261204T164500Z
+SUMMARY:Kappa Bar vs Crown City (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Kappa Bar 2 - Crown City 0\nMap scores:\n- Inferno: Kappa Bar 13 - Crown City 3\n- Ancient: Kappa Bar 13 - Crown City 8
+LOCATION:Svenska Elitserien Fall 2026 Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400921@counter-strike-calendar
+DTSTAMP:20261204T185707Z
+DTSTART:20261204T162000Z
+DTEND:20261204T192000Z
+SUMMARY:Lilmix vs Crown City (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lilmix 2 - Crown City 0\nMap scores:\n- Inferno: Lilmix 13 - Crown City 2\n- Ancient: Lilmix 13 - Crown City 2
 LOCATION:Svenska Elitserien Fall 2026 Finals
 END:VEVENT
 END:VCALENDAR

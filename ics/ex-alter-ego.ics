@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400934@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261203T135715Z
 DTEND:20261203T165715Z
 SUMMARY:ex-Alter Ego vs WXM (2-1)
@@ -14,11 +14,20 @@ LOCATION:ESL Challenger League Season 52 Asia-Pacific Cup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401016@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261204T140000Z
 DTEND:20261204T170000Z
-SUMMARY:Avengers vs ex-Alter Ego
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Avengers vs ex-Alter Ego (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Avengers 2 - ex-Alter Ego 1\nMap scores:\n- Anubis: Avengers 5 - ex-Alter Ego 13\n- Mirage: Avengers 13 - ex-Alter Ego 9\n- Ancient: Avengers 13 - ex-Alter Ego 9
+LOCATION:ESL Challenger League Season 52 Asia-Pacific Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401022@counter-strike-calendar
+DTSTAMP:20261204T185707Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:ex-Alter Ego vs TaiChangGu1
+DESCRIPTION:Format: Unknown\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Asia-Pacific Cup 4
 END:VEVENT
 END:VCALENDAR

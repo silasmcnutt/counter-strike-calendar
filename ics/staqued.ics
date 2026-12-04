@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400941@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261204T100000Z
 DTEND:20261204T130000Z
-SUMMARY:Rooster vs Staqued
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Rooster vs Staqued (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Rooster 2 - Staqued 0\nMap scores:\n- Cache: Rooster 13 - Staqued 3\n- Inferno: Rooster 13 - Staqued 10
 LOCATION:ESL Challenger League Season 52 Oceania Cup 4
 END:VEVENT
 END:VCALENDAR

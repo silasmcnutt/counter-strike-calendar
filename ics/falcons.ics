@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400756@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261202T040000Z
 DTEND:20261202T070000Z
 SUMMARY:Falcons vs 100 Thieves (2-1)
@@ -14,11 +14,29 @@ LOCATION:PGL Major Singapore 2026
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400768@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261203T082500Z
 DTEND:20261203T112500Z
 SUMMARY:Falcons vs 1win (0-2)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Falcons 0 - 1win 2\nMap scores:\n- Mirage: Falcons 11 - 1win 13\n- Anubis: Falcons 14 - 1win 16
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400775@counter-strike-calendar
+DTSTAMP:20261204T185707Z
+DTSTART:20261204T075000Z
+DTEND:20261204T105000Z
+SUMMARY:Falcons vs Ninjas in Pyjamas (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Falcons 0 - Ninjas in Pyjamas 2\nMap scores:\n- Ancient: Falcons 6 - Ninjas in Pyjamas 13\n- Dust2: Falcons 7 - Ninjas in Pyjamas 13
+LOCATION:PGL Major Singapore 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400785@counter-strike-calendar
+DTSTAMP:20261204T185707Z
+DTSTART:20261205T110000Z
+DTEND:20261205T140000Z
+SUMMARY:Aurora vs Falcons
+DESCRIPTION:Format: Unknown\nStatus: Scheduled
 LOCATION:PGL Major Singapore 2026
 END:VEVENT
 END:VCALENDAR

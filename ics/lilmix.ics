@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400640@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261121T204601Z
 DTEND:20261121T234601Z
 SUMMARY:Illyrians vs Lilmix (1-2)
@@ -14,7 +14,7 @@ LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400643@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261122T153145Z
 DTEND:20261122T183145Z
 SUMMARY:Phantom Academy vs Lilmix (0-1)
@@ -23,7 +23,7 @@ LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400649@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261124T114210Z
 DTEND:20261124T144210Z
 SUMMARY:Lilmix vs MAYBE (1-2)
@@ -32,11 +32,20 @@ LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400917@counter-strike-calendar
-DTSTAMP:20261204T085550Z
+DTSTAMP:20261204T185707Z
 DTSTART:20261204T090000Z
 DTEND:20261204T120000Z
-SUMMARY:Lilmix vs Minkens finest
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Lilmix vs Minkens finest (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lilmix 1 - Minkens finest 2\nMap scores:\n- Mirage: Lilmix 16 - Minkens finest 19\n- Ancient: Lilmix 13 - Minkens finest 3\n- Anubis: Lilmix 11 - Minkens finest 13
+LOCATION:Svenska Elitserien Fall 2026 Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400921@counter-strike-calendar
+DTSTAMP:20261204T185707Z
+DTSTART:20261204T162000Z
+DTEND:20261204T192000Z
+SUMMARY:Lilmix vs Crown City (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lilmix 2 - Crown City 0\nMap scores:\n- Inferno: Lilmix 13 - Crown City 2\n- Ancient: Lilmix 13 - Crown City 2
 LOCATION:Svenska Elitserien Fall 2026 Finals
 END:VEVENT
 END:VCALENDAR
