@@ -4,26 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400637@counter-strike-calendar
-DTSTAMP:20261204T185707Z
-DTSTART:20261121T090000Z
-DTEND:20261121T120000Z
-SUMMARY:Azuolas vs Phantom Academy (0-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Azuolas 0 - Phantom Academy 2\nMap scores:\n- Mirage: Azuolas 5 - Phantom Academy 13\n- Ancient: Azuolas 4 - Phantom Academy 13
-LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
-END:VEVENT
-BEGIN:VEVENT
-UID:cs2-match-2400641@counter-strike-calendar
-DTSTAMP:20261204T185707Z
-DTSTART:20261122T073129Z
-DTEND:20261122T103129Z
-SUMMARY:Azuolas vs Illyrians (0-1)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Azuolas 0 - Illyrians 1
-LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400807@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261127T123000Z
 DTEND:20261127T153000Z
 SUMMARY:Azuolas vs Honvéd (0-2)
@@ -32,7 +14,7 @@ LOCATION:CCT 2026 Europe Series 16 Closed Qualifier
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400810@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261128T084938Z
 DTEND:20261128T114938Z
 SUMMARY:MASONIC vs Azuolas (0-1)
@@ -41,11 +23,20 @@ LOCATION:CCT 2026 Europe Series 16 Closed Qualifier
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400816@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261129T173520Z
 DTEND:20261129T203520Z
 SUMMARY:Honvéd vs Azuolas (2-1)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Honvéd 2 - Azuolas 1\nMap scores:\n- Mirage: Honvéd 13 - Azuolas 4\n- Cache: Honvéd 11 - Azuolas 13\n- Dust2: Honvéd 13 - Azuolas 5
 LOCATION:CCT 2026 Europe Series 16 Closed Qualifier
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401088@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261209T090000Z
+DTEND:20261209T120000Z
+SUMMARY:Azuolas vs Lunacy
+DESCRIPTION:Format: BO3\nStatus: Scheduled
+LOCATION:European Pro League Series 11
 END:VEVENT
 END:VCALENDAR

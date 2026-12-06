@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400733@counter-strike-calendar
-DTSTAMP:20261204T185707Z
-DTSTART:20261121T015500Z
-DTEND:20261121T045500Z
-SUMMARY:Swole Patrol vs Feistein (1-0)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Swole Patrol 1 - Feistein 0
-LOCATION:CROSSFIRE Season 7
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400749@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261122T213921Z
 DTEND:20261123T003921Z
 SUMMARY:LAG vs Swole Patrol (0-2)
@@ -23,11 +14,20 @@ LOCATION:CROSSFIRE Season 7
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400909@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261202T020000Z
 DTEND:20261202T050000Z
 SUMMARY:Swole Patrol vs regain (0-2)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Swole Patrol 0 - regain 2\nMap scores:\n- Dust2: Swole Patrol 2 - regain 13\n- Inferno: Swole Patrol 4 - regain 13
+LOCATION:CROSSFIRE Season 7
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401080@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Swole Patrol vs Elusive (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Swole Patrol 2 - Elusive 0\nMap scores:\n- Cache: Swole Patrol 13 - Elusive 8\n- Ancient: Swole Patrol 13 - Elusive 7
 LOCATION:CROSSFIRE Season 7
 END:VEVENT
 END:VCALENDAR

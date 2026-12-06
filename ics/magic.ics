@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401035@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261203T140000Z
 DTEND:20261203T170000Z
 SUMMARY:magic vs SAW Youngsters (2-0)
@@ -14,11 +14,29 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401043@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261203T180000Z
 DTEND:20261203T210000Z
 SUMMARY:Johnny Speeds vs magic (1-2)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Johnny Speeds 1 - magic 2\nMap scores:\n- Inferno: Johnny Speeds 13 - magic 4\n- Ancient: Johnny Speeds 6 - magic 13\n- Mirage: Johnny Speeds 8 - magic 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 13
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401059@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+SUMMARY:PRIVATE vs magic (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: PRIVATE 0 - magic 2\nMap scores:\n- Dust2: PRIVATE 8 - magic 13\n- Cache: PRIVATE 11 - magic 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 13
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401062@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:magic vs Inner Circle Academy (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: magic 2 - Inner Circle Academy 0\nMap scores:\n- Anubis: magic 13 - Inner Circle Academy 10\n- Cache: magic 13 - Inner Circle Academy 4
 LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 END:VCALENDAR

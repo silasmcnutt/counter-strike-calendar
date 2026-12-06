@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400547@counter-strike-calendar
-DTSTAMP:20261204T185707Z
-DTSTART:20261121T191004Z
-DTEND:20261121T221004Z
-SUMMARY:SAW vs Famalicão (1-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: SAW 1 - Famalicão 2\nMap scores:\n- Ancient: SAW 13 - Famalicão 6\n- Inferno: SAW 14 - Famalicão 16\n- Dust2: SAW 11 - Famalicão 13
-LOCATION:Master League Portugal Season 19
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400549@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261122T192541Z
 DTEND:20261122T222541Z
 SUMMARY:RBLS vs Famalicão (2-3)

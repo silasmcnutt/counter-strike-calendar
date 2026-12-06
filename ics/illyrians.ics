@@ -4,26 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400640@counter-strike-calendar
-DTSTAMP:20261204T185707Z
-DTSTART:20261121T204601Z
-DTEND:20261121T234601Z
-SUMMARY:Illyrians vs Lilmix (1-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Illyrians 1 - Lilmix 2\nMap scores:\n- Ancient: Illyrians 13 - Lilmix 7\n- Dust2: Illyrians 11 - Lilmix 13\n- Mirage: Illyrians 9 - Lilmix 13
-LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
-END:VEVENT
-BEGIN:VEVENT
-UID:cs2-match-2400641@counter-strike-calendar
-DTSTAMP:20261204T185707Z
-DTSTART:20261122T073129Z
-DTEND:20261122T103129Z
-SUMMARY:Azuolas vs Illyrians (0-1)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Azuolas 0 - Illyrians 1
-LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400647@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261123T171723Z
 DTEND:20261123T201723Z
 SUMMARY:Illyrians vs Phantom Academy (0-2)
@@ -32,7 +14,7 @@ LOCATION:CCT 2026 Europe Series 15 Closed Qualifier
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2400880@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261126T090000Z
 DTEND:20261126T120000Z
 SUMMARY:ex-INOX vs Illyrians (2-0)

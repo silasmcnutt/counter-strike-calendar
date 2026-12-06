@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Counter Strike Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2401116@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261205T143500Z
+DTEND:20261205T173500Z
+SUMMARY:Spirit HU vs Honvéd (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Spirit HU 1 - Honvéd 2\nMap scores:\n- Inferno: Spirit HU 9 - Honvéd 13\n- Dust2: Spirit HU 13 - Honvéd 4\n- Nuke: Spirit HU 7 - Honvéd 13
+LOCATION:Digital Warriors Autumn Cup 2026
+END:VEVENT
+END:VCALENDAR

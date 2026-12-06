@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400941@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261204T100000Z
 DTEND:20261204T130000Z
 SUMMARY:Rooster vs Staqued (2-0)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Rooster 2 - Staqued 0\nMap scores:\n- Cache: Rooster 13 - Staqued 3\n- Inferno: Rooster 13 - Staqued 10
+LOCATION:ESL Challenger League Season 52 Oceania Cup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400946@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261206T095948Z
+DTEND:20261206T125948Z
+SUMMARY:Staqued vs KZG (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Staqued 1 - KZG 2\nMap scores:\n- Inferno: Staqued 10 - KZG 13\n- Cache: Staqued 13 - KZG 11\n- Dust2: Staqued 3 - KZG 13
 LOCATION:ESL Challenger League Season 52 Oceania Cup 4
 END:VEVENT
 END:VCALENDAR

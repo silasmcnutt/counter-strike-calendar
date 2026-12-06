@@ -5,11 +5,38 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400919@counter-strike-calendar
-DTSTAMP:20261204T185707Z
+DTSTAMP:20261206T165946Z
 DTSTART:20261204T134500Z
 DTEND:20261204T164500Z
 SUMMARY:Kappa Bar vs Crown City (2-0)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Kappa Bar 2 - Crown City 0\nMap scores:\n- Inferno: Kappa Bar 13 - Crown City 3\n- Ancient: Kappa Bar 13 - Crown City 8
+LOCATION:Svenska Elitserien Fall 2026 Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400927@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261205T124500Z
+DTEND:20261205T154500Z
+SUMMARY:LFO 10 vs Kappa Bar (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: LFO 10 2 - Kappa Bar 1\nMap scores:\n- Cache: LFO 10 13 - Kappa Bar 4\n- Ancient: LFO 10 13 - Kappa Bar 16\n- Inferno: LFO 10 13 - Kappa Bar 7
+LOCATION:Svenska Elitserien Fall 2026 Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400929@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261205T163000Z
+DTEND:20261205T193000Z
+SUMMARY:XEPT vs Kappa Bar (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: XEPT 1 - Kappa Bar 2\nMap scores:\n- Ancient: XEPT 13 - Kappa Bar 10\n- Cache: XEPT 11 - Kappa Bar 13\n- Inferno: XEPT 13 - Kappa Bar 16
+LOCATION:Svenska Elitserien Fall 2026 Finals
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2400930@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261205T200500Z
+DTEND:20261205T230500Z
+SUMMARY:LFO 10 vs Kappa Bar (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: LFO 10 2 - Kappa Bar 0\nMap scores:\n- Cache: LFO 10 13 - Kappa Bar 7\n- Ancient: LFO 10 13 - Kappa Bar 10
 LOCATION:Svenska Elitserien Fall 2026 Finals
 END:VEVENT
 END:VCALENDAR

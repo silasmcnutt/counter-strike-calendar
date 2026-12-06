@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Counter Strike Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cs2-match-2401078@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261205T113000Z
+DTEND:20261205T143000Z
+SUMMARY:Lunacy vs TulpaR (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lunacy 0 - TulpaR 2\nMap scores:\n- Mirage: Lunacy 11 - TulpaR 13\n- Ancient: Lunacy 0 - TulpaR 13
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401087@counter-strike-calendar
+DTSTAMP:20261206T165946Z
+DTSTART:20261209T090000Z
+DTEND:20261209T120000Z
+SUMMARY:Spectre vs TulpaR
+DESCRIPTION:Format: BO3\nStatus: Scheduled
+LOCATION:European Pro League Series 11
+END:VEVENT
+END:VCALENDAR
