@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401072@counter-strike-calendar
-DTSTAMP:20261206T165946Z
-DTSTART:20261206T160000Z
-DTEND:20261206T190000Z
-SUMMARY:Fire Flux vs Spirit Academy Green
-DESCRIPTION:Format: Unknown\nStatus: Scheduled
+DTSTAMP:20261207T010052Z
+DTSTART:20261206T163000Z
+DTEND:20261206T193000Z
+SUMMARY:Fire Flux vs Spirit Academy Green (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Fire Flux 2 - Spirit Academy Green 0\nMap scores:\n- Nuke: Fire Flux 13 - Spirit Academy Green 5\n- Dust2: Fire Flux 13 - Spirit Academy Green 9
 LOCATION:ESEA Advanced Season 59 Europe
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401085@counter-strike-calendar
-DTSTAMP:20261206T165946Z
+DTSTAMP:20261207T010052Z
 DTSTART:20261208T090000Z
 DTEND:20261208T120000Z
 SUMMARY:G2 Ares vs Spirit Academy Green

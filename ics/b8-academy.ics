@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400744@counter-strike-calendar
-DTSTAMP:20261206T165946Z
-DTSTART:20261122T182223Z
-DTEND:20261122T212223Z
-SUMMARY:IC Prospect vs B8 Academy (0-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: IC Prospect 0 - B8 Academy 2\nMap scores:\n- Mirage: IC Prospect 6 - B8 Academy 13\n- Anubis: IC Prospect 8 - B8 Academy 13
-LOCATION:UESF Championship of Ukraine 2026 Stage 5 Finals
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2401070@counter-strike-calendar
-DTSTAMP:20261206T165946Z
+DTSTAMP:20261207T010052Z
 DTSTART:20261208T190000Z
 DTEND:20261208T220000Z
 SUMMARY:OldBoys FR vs B8 Academy
