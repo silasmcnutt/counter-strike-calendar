@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401084@counter-strike-calendar
-DTSTAMP:20261207T031932Z
+DTSTAMP:20261207T150218Z
 DTSTART:20261207T113000Z
 DTEND:20261207T143000Z
-SUMMARY:Fire Flux vs Glitch
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Fire Flux vs Glitch (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Fire Flux 0 - Glitch 2\nMap scores:\n- Inferno: Fire Flux 5 - Glitch 13\n- Dust2: Fire Flux 6 - Glitch 13
 LOCATION:European Pro League Series 11
 END:VEVENT
 END:VCALENDAR

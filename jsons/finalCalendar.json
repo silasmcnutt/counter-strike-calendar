@@ -412,7 +412,7 @@
     "start": "2026-12-10T12:00:00.000Z",
     "end": "2026-12-10T15:00:00.000Z",
     "summary": "FUT vs Natus Vincere",
-    "description": "Format: Unknown\nStatus: Scheduled",
+    "description": "Format: BO3\nStatus: Scheduled",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "FUT",
@@ -424,7 +424,7 @@
     "start": "2026-12-11T09:00:00.000Z",
     "end": "2026-12-11T12:00:00.000Z",
     "summary": "Vitality vs 1win",
-    "description": "Format: Unknown\nStatus: Scheduled",
+    "description": "Format: BO3\nStatus: Scheduled",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "Vitality",
@@ -436,7 +436,7 @@
     "start": "2026-12-11T12:00:00.000Z",
     "end": "2026-12-11T15:00:00.000Z",
     "summary": "FURIA vs Spirit",
-    "description": "Format: Unknown\nStatus: Scheduled",
+    "description": "Format: BO3\nStatus: Scheduled",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "FURIA",

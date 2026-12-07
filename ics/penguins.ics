@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401148@counter-strike-calendar
-DTSTAMP:20261207T031932Z
-DTSTART:20261207T060000Z
-DTEND:20261207T090000Z
-SUMMARY:Revenge vs Penguins
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+DTSTAMP:20261207T150218Z
+DTSTART:20261207T060828Z
+DTEND:20261207T090828Z
+SUMMARY:Revenge vs Penguins (0-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Revenge 0 - Penguins 1
+LOCATION:BRO Cyber League Season 3
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401151@counter-strike-calendar
+DTSTAMP:20261207T150218Z
+DTSTART:20261207T090000Z
+DTEND:20261207T120000Z
+SUMMARY:Penguins vs TulpaR (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Penguins 1 - TulpaR 2\nMap scores:\n- Nuke: Penguins 13 - TulpaR 11\n- Dust2: Penguins 7 - TulpaR 13\n- Ancient: Penguins 7 - TulpaR 13
 LOCATION:BRO Cyber League Season 3
 END:VEVENT
 END:VCALENDAR
