@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401120@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261207T140000Z
 DTEND:20261207T170000Z
-SUMMARY:QUAZAR vs KOI
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:QUAZAR vs KOI (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: QUAZAR 1 - KOI 2\nMap scores:\n- Cache: QUAZAR 13 - KOI 5\n- Inferno: QUAZAR 11 - KOI 13\n- Mirage: QUAZAR 10 - KOI 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401127@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261207T175928Z
+DTEND:20261207T205928Z
+SUMMARY:Inner Circle Academy vs KOI (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Inner Circle Academy 1 - KOI 2\nMap scores:\n- Anubis: Inner Circle Academy 13 - KOI 10\n- Nuke: Inner Circle Academy 7 - KOI 13\n- Ancient: Inner Circle Academy 4 - KOI 13
 LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT
 END:VCALENDAR

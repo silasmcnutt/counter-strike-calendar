@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401071@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261207T160000Z
 DTEND:20261207T190000Z
-SUMMARY:JUMBO vs Vitality Academy
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:JUMBO vs Vitality Academy (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: JUMBO 2 - Vitality Academy 1\nMap scores:\n- Anubis: JUMBO 9 - Vitality Academy 13\n- Cache: JUMBO 13 - Vitality Academy 11\n- Mirage: JUMBO 13 - Vitality Academy 10
 LOCATION:ESEA Advanced Season 59 Europe
 END:VEVENT
 END:VCALENDAR

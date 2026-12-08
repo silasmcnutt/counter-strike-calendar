@@ -4,21 +4,21 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400374@counter-strike-calendar
-DTSTAMP:20261207T150218Z
-DTSTART:20261123T182348Z
-DTEND:20261123T212348Z
-SUMMARY:Betclic vs Virtus.pro (0-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Betclic 0 - Virtus.pro 2\nMap scores:\n- Cache: Betclic 10 - Virtus.pro 13\n- Mirage: Betclic 20 - Virtus.pro 22
-LOCATION:NODWIN Clutch Series 14
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2401117@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261207T140000Z
 DTEND:20261207T170000Z
-SUMMARY:Virtus.pro vs Johnny Speeds
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Virtus.pro vs Johnny Speeds (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Virtus.pro 2 - Johnny Speeds 0\nMap scores:\n- Cache: Virtus.pro 13 - Johnny Speeds 10\n- Dust2: Virtus.pro 13 - Johnny Speeds 6
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401125@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261207T175810Z
+DTEND:20261207T205810Z
+SUMMARY:Virtus.pro vs INFINITE (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Virtus.pro 2 - INFINITE 0\nMap scores:\n- Cache: Virtus.pro 13 - INFINITE 4\n- Mirage: Virtus.pro 13 - INFINITE 10
 LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT
 END:VCALENDAR

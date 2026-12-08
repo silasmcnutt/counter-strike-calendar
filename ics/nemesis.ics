@@ -5,9 +5,27 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401119@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261207T140000Z
 DTEND:20261207T170000Z
+SUMMARY:Nemesis vs Inner Circle Academy (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Nemesis 0 - Inner Circle Academy 2\nMap scores:\n- Dust2: Nemesis 5 - Inner Circle Academy 13\n- Cache: Nemesis 11 - Inner Circle Academy 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401128@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:Nemesis vs QUAZAR (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Nemesis 2 - QUAZAR 0\nMap scores:\n- Mirage: Nemesis 19 - QUAZAR 17\n- Inferno: Nemesis 13 - QUAZAR 4
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401134@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261208T140000Z
+DTEND:20261208T170000Z
 SUMMARY:Nemesis vs Inner Circle Academy
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Europe Cup 14

@@ -5,10 +5,28 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401121@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261207T140000Z
 DTEND:20261207T170000Z
-SUMMARY:magic vs WBT Academy
+SUMMARY:magic vs WBT Academy (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: magic 2 - WBT Academy 1\nMap scores:\n- Anubis: magic 7 - WBT Academy 13\n- Cache: magic 13 - WBT Academy 6\n- Dust2: magic 13 - WBT Academy 4
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401130@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261207T175940Z
+DTEND:20261207T205940Z
+SUMMARY:Alliance vs WBT Academy (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Alliance 1 - WBT Academy 2\nMap scores:\n- Anubis: Alliance 13 - WBT Academy 16\n- Ancient: Alliance 16 - WBT Academy 13\n- Mirage: Alliance 10 - WBT Academy 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401135@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261208T140000Z
+DTEND:20261208T170000Z
+SUMMARY:Lazer Cats vs WBT Academy
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT

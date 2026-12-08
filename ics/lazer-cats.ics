@@ -5,10 +5,28 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401122@counter-strike-calendar
-DTSTAMP:20261207T150218Z
-DTSTART:20261207T140000Z
-DTEND:20261207T170000Z
-SUMMARY:Lazer Cats vs Alliance
+DTSTAMP:20261208T045702Z
+DTSTART:20261207T135512Z
+DTEND:20261207T165512Z
+SUMMARY:Lazer Cats vs Alliance (2-0)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lazer Cats 2 - Alliance 0\nMap scores:\n- Ancient: Lazer Cats 16 - Alliance 12\n- Inferno: Lazer Cats 13 - Alliance 9
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401129@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261207T180000Z
+DTEND:20261207T210000Z
+SUMMARY:Lazer Cats vs magic (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lazer Cats 1 - magic 2\nMap scores:\n- Ancient: Lazer Cats 10 - magic 13\n- Dust2: Lazer Cats 16 - magic 13\n- Inferno: Lazer Cats 2 - magic 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401135@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261208T140000Z
+DTEND:20261208T170000Z
+SUMMARY:Lazer Cats vs WBT Academy
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT

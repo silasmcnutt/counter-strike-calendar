@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401038@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261203T135450Z
 DTEND:20261203T165450Z
 SUMMARY:Lavked vs Inner Circle Academy (0-2)
@@ -14,7 +14,7 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401045@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261203T180000Z
 DTEND:20261203T210000Z
 SUMMARY:PRIVATE vs Inner Circle Academy (0-2)
@@ -23,7 +23,7 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401060@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261205T135919Z
 DTEND:20261205T165919Z
 SUMMARY:Inner Circle Academy vs Johnny Speeds (2-0)
@@ -32,7 +32,7 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401062@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:magic vs Inner Circle Academy (2-0)
@@ -41,9 +41,27 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 13
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401119@counter-strike-calendar
-DTSTAMP:20261207T150218Z
+DTSTAMP:20261208T045702Z
 DTSTART:20261207T140000Z
 DTEND:20261207T170000Z
+SUMMARY:Nemesis vs Inner Circle Academy (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Nemesis 0 - Inner Circle Academy 2\nMap scores:\n- Dust2: Nemesis 5 - Inner Circle Academy 13\n- Cache: Nemesis 11 - Inner Circle Academy 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401127@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261207T175928Z
+DTEND:20261207T205928Z
+SUMMARY:Inner Circle Academy vs KOI (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Inner Circle Academy 1 - KOI 2\nMap scores:\n- Anubis: Inner Circle Academy 13 - KOI 10\n- Nuke: Inner Circle Academy 7 - KOI 13\n- Ancient: Inner Circle Academy 4 - KOI 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401134@counter-strike-calendar
+DTSTAMP:20261208T045702Z
+DTSTART:20261208T140000Z
+DTEND:20261208T170000Z
 SUMMARY:Nemesis vs Inner Circle Academy
 DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Europe Cup 14

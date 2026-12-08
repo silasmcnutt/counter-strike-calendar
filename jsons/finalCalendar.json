@@ -361,8 +361,8 @@
   },
   {
     "id": "cs2-match-2400786",
-    "start": "2026-12-06T05:59:06.092Z",
-    "end": "2026-12-06T08:59:06.092Z",
+    "start": "2026-12-06T05:59:06Z",
+    "end": "2026-12-06T08:59:06Z",
     "summary": "Ninjas in Pyjamas vs Legacy (2-1)",
     "description": "Format: BO3\nStatus: Completed\nFinal score: Ninjas in Pyjamas 2 - Legacy 1\nMap scores:\n- Inferno: Ninjas in Pyjamas 5 - Legacy 13\n- Ancient: Ninjas in Pyjamas 13 - Legacy 10\n- Mirage: Ninjas in Pyjamas 22 - Legacy 18",
     "location": "PGL Major Singapore 2026",
@@ -373,8 +373,8 @@
   },
   {
     "id": "cs2-match-2400787",
-    "start": "2026-12-06T10:00:00.000Z",
-    "end": "2026-12-06T13:00:00.000Z",
+    "start": "2026-12-06T10:00:00Z",
+    "end": "2026-12-06T13:00:00Z",
     "summary": "Natus Vincere vs Aurora (2-0)",
     "description": "Format: BO3\nStatus: Completed\nFinal score: Natus Vincere 2 - Aurora 0\nMap scores:\n- Dust2: Natus Vincere 13 - Aurora 5\n- Mirage: Natus Vincere 13 - Aurora 9",
     "location": "PGL Major Singapore 2026",
@@ -385,8 +385,8 @@
   },
   {
     "id": "cs2-match-2400788",
-    "start": "2026-12-06T12:17:22.694Z",
-    "end": "2026-12-06T15:17:22.694Z",
+    "start": "2026-12-06T12:17:22Z",
+    "end": "2026-12-06T15:17:22Z",
     "summary": "MOUZ vs Spirit (1-2)",
     "description": "Format: BO3\nStatus: Completed\nFinal score: MOUZ 1 - Spirit 2\nMap scores:\n- Ancient: MOUZ 13 - Spirit 9\n- Mirage: MOUZ 2 - Spirit 13\n- Dust2: MOUZ 9 - Spirit 13",
     "location": "PGL Major Singapore 2026",
