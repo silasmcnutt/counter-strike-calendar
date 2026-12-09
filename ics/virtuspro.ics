@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401117@counter-strike-calendar
-DTSTAMP:20261208T180623Z
+DTSTAMP:20261209T033852Z
 DTSTART:20261207T140000Z
 DTEND:20261207T170000Z
 SUMMARY:Virtus.pro vs Johnny Speeds (2-0)
@@ -14,11 +14,20 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401125@counter-strike-calendar
-DTSTAMP:20261208T180623Z
+DTSTAMP:20261209T033852Z
 DTSTART:20261207T175810Z
 DTEND:20261207T205810Z
 SUMMARY:Virtus.pro vs INFINITE (2-0)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Virtus.pro 2 - INFINITE 0\nMap scores:\n- Cache: Virtus.pro 13 - INFINITE 4\n- Mirage: Virtus.pro 13 - INFINITE 10
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401137@counter-strike-calendar
+DTSTAMP:20261209T033852Z
+DTSTART:20261208T180000Z
+DTEND:20261208T210000Z
+SUMMARY:Virtus.pro vs WBT Academy (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Virtus.pro 0 - WBT Academy 2\nMap scores:\n- Ancient: Virtus.pro 10 - WBT Academy 13\n- Dust2: Virtus.pro 9 - WBT Academy 13
 LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT
 END:VCALENDAR

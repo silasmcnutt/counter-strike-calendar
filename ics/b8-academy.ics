@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401070@counter-strike-calendar
-DTSTAMP:20261208T180623Z
+DTSTAMP:20261209T033852Z
 DTSTART:20261208T190000Z
 DTEND:20261208T220000Z
-SUMMARY:OldBoys FR vs B8 Academy
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:OldBoys FR vs B8 Academy (1-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: OldBoys FR 1 - B8 Academy 2\nMap scores:\n- Dust2: OldBoys FR 13 - B8 Academy 7\n- Mirage: OldBoys FR 8 - B8 Academy 13\n- Cache: OldBoys FR 9 - B8 Academy 13
 LOCATION:ESEA Advanced Season 59 Europe
 END:VEVENT
 END:VCALENDAR

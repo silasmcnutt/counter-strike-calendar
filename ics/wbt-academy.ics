@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401121@counter-strike-calendar
-DTSTAMP:20261208T180623Z
+DTSTAMP:20261209T033852Z
 DTSTART:20261207T140000Z
 DTEND:20261207T170000Z
 SUMMARY:magic vs WBT Academy (2-1)
@@ -14,7 +14,7 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401130@counter-strike-calendar
-DTSTAMP:20261208T180623Z
+DTSTAMP:20261209T033852Z
 DTSTART:20261207T175940Z
 DTEND:20261207T205940Z
 SUMMARY:Alliance vs WBT Academy (1-2)
@@ -23,11 +23,29 @@ LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401135@counter-strike-calendar
-DTSTAMP:20261208T180623Z
+DTSTAMP:20261209T033852Z
 DTSTART:20261208T135935Z
 DTEND:20261208T165935Z
 SUMMARY:Lazer Cats vs WBT Academy (0-2)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Lazer Cats 0 - WBT Academy 2\nMap scores:\n- Anubis: Lazer Cats 14 - WBT Academy 16\n- Ancient: Lazer Cats 14 - WBT Academy 16
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401137@counter-strike-calendar
+DTSTAMP:20261209T033852Z
+DTSTART:20261208T180000Z
+DTEND:20261208T210000Z
+SUMMARY:Virtus.pro vs WBT Academy (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Virtus.pro 0 - WBT Academy 2\nMap scores:\n- Ancient: Virtus.pro 10 - WBT Academy 13\n- Dust2: Virtus.pro 9 - WBT Academy 13
+LOCATION:ESL Challenger League Season 52 Europe Cup 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401141@counter-strike-calendar
+DTSTAMP:20261209T033852Z
+DTSTART:20261209T140000Z
+DTEND:20261209T170000Z
+SUMMARY:WBT Academy vs Nemesis
+DESCRIPTION:Format: BO3\nStatus: Scheduled
 LOCATION:ESL Challenger League Season 52 Europe Cup 14
 END:VEVENT
 END:VCALENDAR
