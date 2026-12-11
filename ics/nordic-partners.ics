@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400663@counter-strike-calendar
-DTSTAMP:20261211T012628Z
-DTSTART:20261127T174923Z
-DTEND:20261127T204923Z
-SUMMARY:Nordic Partners vs XMETA (1-2)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Nordic Partners 1 - XMETA 2\nMap scores:\n- Cache: Nordic Partners 13 - XMETA 6\n- Mirage: Nordic Partners 3 - XMETA 13\n- Ancient: Nordic Partners 10 - XMETA 13
-LOCATION:CCT 2026 Europe Series 15
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400670@counter-strike-calendar
-DTSTAMP:20261211T012628Z
+DTSTAMP:20261211T175915Z
 DTSTART:20261129T180032Z
 DTEND:20261129T210032Z
 SUMMARY:Nordic Partners vs Drama (1-2)

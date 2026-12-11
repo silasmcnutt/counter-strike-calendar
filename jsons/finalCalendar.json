@@ -423,8 +423,8 @@
     "id": "cs2-match-2400791",
     "start": "2026-12-11T09:00:00.000Z",
     "end": "2026-12-11T12:00:00.000Z",
-    "summary": "Vitality vs 1win",
-    "description": "Format: BO3\nStatus: Scheduled",
+    "summary": "Vitality vs 1win (0-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: Vitality 0 - 1win 2\nMap scores:\n- Cache: Vitality 11 - 1win 13\n- Inferno: Vitality 7 - 1win 13",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "Vitality",
@@ -433,10 +433,10 @@
   },
   {
     "id": "cs2-match-2400792",
-    "start": "2026-12-11T12:00:00.000Z",
-    "end": "2026-12-11T15:00:00.000Z",
-    "summary": "FURIA vs Spirit",
-    "description": "Format: BO3\nStatus: Scheduled",
+    "start": "2026-12-11T12:10:00.000Z",
+    "end": "2026-12-11T15:10:00.000Z",
+    "summary": "FURIA vs Spirit (2-1)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: FURIA 2 - Spirit 1\nMap scores:\n- Ancient: FURIA 10 - Spirit 13\n- Dust2: FURIA 16 - Spirit 14\n- Mirage: FURIA 13 - Spirit 8",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "FURIA",
@@ -453,6 +453,18 @@
     "teams": [
       "G2",
       "Natus Vincere"
+    ]
+  },
+  {
+    "id": "cs2-match-2400794",
+    "start": "2026-12-12T12:00:00.000Z",
+    "end": "2026-12-12T15:00:00.000Z",
+    "summary": "1win vs FURIA",
+    "description": "Format: BO3\nStatus: Scheduled",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "1win",
+      "FURIA"
     ]
   }
 ]

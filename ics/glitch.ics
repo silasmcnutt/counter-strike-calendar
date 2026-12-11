@@ -5,11 +5,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401084@counter-strike-calendar
-DTSTAMP:20261211T012628Z
+DTSTAMP:20261211T175915Z
 DTSTART:20261207T113000Z
 DTEND:20261207T143000Z
 SUMMARY:Fire Flux vs Glitch (0-2)
 DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Fire Flux 0 - Glitch 2\nMap scores:\n- Inferno: Fire Flux 5 - Glitch 13\n- Dust2: Fire Flux 6 - Glitch 13
+LOCATION:European Pro League Series 11
+END:VEVENT
+BEGIN:VEVENT
+UID:cs2-match-2401091@counter-strike-calendar
+DTSTAMP:20261211T175915Z
+DTSTART:20261211T113000Z
+DTEND:20261211T143000Z
+SUMMARY:Noir Verse vs Glitch (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Noir Verse 0 - Glitch 2\nMap scores:\n- Cache: Noir Verse 9 - Glitch 13\n- Anubis: Noir Verse 10 - Glitch 13
 LOCATION:European Pro League Series 11
 END:VEVENT
 END:VCALENDAR
