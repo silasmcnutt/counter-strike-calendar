@@ -397,10 +397,10 @@
   },
   {
     "id": "cs2-match-2400789",
-    "start": "2026-12-10T09:00:00.000Z",
-    "end": "2026-12-10T12:00:00.000Z",
-    "summary": "G2 vs Ninjas in Pyjamas",
-    "description": "Format: BO3\nStatus: Scheduled",
+    "start": "2026-12-10T08:56:43.991Z",
+    "end": "2026-12-10T11:56:43.991Z",
+    "summary": "G2 vs Ninjas in Pyjamas (2-0)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: G2 2 - Ninjas in Pyjamas 0\nMap scores:\n- Nuke: G2 13 - Ninjas in Pyjamas 10\n- Anubis: G2 13 - Ninjas in Pyjamas 9",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "G2",
@@ -411,8 +411,8 @@
     "id": "cs2-match-2400790",
     "start": "2026-12-10T12:00:00.000Z",
     "end": "2026-12-10T15:00:00.000Z",
-    "summary": "FUT vs Natus Vincere",
-    "description": "Format: BO3\nStatus: Scheduled",
+    "summary": "FUT vs Natus Vincere (0-2)",
+    "description": "Format: BO3\nStatus: Completed\nFinal score: FUT 0 - Natus Vincere 2\nMap scores:\n- Ancient: FUT 10 - Natus Vincere 13\n- Dust2: FUT 11 - Natus Vincere 13",
     "location": "PGL Major Singapore 2026",
     "teams": [
       "FUT",
@@ -441,6 +441,18 @@
     "teams": [
       "FURIA",
       "Spirit"
+    ]
+  },
+  {
+    "id": "cs2-match-2400793",
+    "start": "2026-12-12T09:00:00.000Z",
+    "end": "2026-12-12T12:00:00.000Z",
+    "summary": "G2 vs Natus Vincere",
+    "description": "Format: BO3\nStatus: Scheduled",
+    "location": "PGL Major Singapore 2026",
+    "teams": [
+      "G2",
+      "Natus Vincere"
     ]
   }
 ]

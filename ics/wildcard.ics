@@ -4,17 +4,8 @@ PRODID:-//Counter Strike Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:cs2-match-2400578@counter-strike-calendar
-DTSTAMP:20261210T073236Z
-DTSTART:20261126T153651Z
-DTEND:20261126T183651Z
-SUMMARY:Wildcard vs Chinggis Warriors (2-1)
-DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Wildcard 2 - Chinggis Warriors 1\nMap scores:\n- Dust2: Wildcard 13 - Chinggis Warriors 7\n- Cache: Wildcard 11 - Chinggis Warriors 13\n- Nuke: Wildcard 19 - Chinggis Warriors 16
-LOCATION:PGL Major Singapore 2026 Stage 1
-END:VEVENT
-BEGIN:VEVENT
 UID:cs2-match-2400580@counter-strike-calendar
-DTSTAMP:20261210T073236Z
+DTSTAMP:20261211T012628Z
 DTSTART:20261127T114314Z
 DTEND:20261127T144314Z
 SUMMARY:Imperial vs Wildcard (2-1)
