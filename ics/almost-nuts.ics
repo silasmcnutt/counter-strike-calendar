@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2400913@counter-strike-calendar
-DTSTAMP:20261211T175915Z
+DTSTAMP:20261212T092456Z
 DTSTART:20261201T020000Z
 DTEND:20261201T050000Z
 SUMMARY:Marsborne vs Almost Nuts (2-0)
@@ -14,11 +14,11 @@ LOCATION:ESEA Advanced Season 59 North America
 END:VEVENT
 BEGIN:VEVENT
 UID:cs2-match-2401073@counter-strike-calendar
-DTSTAMP:20261211T175915Z
+DTSTAMP:20261212T092456Z
 DTSTART:20261212T020000Z
 DTEND:20261212T050000Z
-SUMMARY:Almost Nuts vs Hairy Scary Bandits
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Almost Nuts vs Hairy Scary Bandits (0-2)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Almost Nuts 0 - Hairy Scary Bandits 2\nMap scores:\n- Dust2: Almost Nuts 10 - Hairy Scary Bandits 13\n- Ancient: Almost Nuts 9 - Hairy Scary Bandits 13
 LOCATION:ESEA Advanced Season 59 North America
 END:VEVENT
 END:VCALENDAR

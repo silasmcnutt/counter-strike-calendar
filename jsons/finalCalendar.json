@@ -445,8 +445,8 @@
   },
   {
     "id": "cs2-match-2400793",
-    "start": "2026-12-12T09:00:00.000Z",
-    "end": "2026-12-12T12:00:00.000Z",
+    "start": "2026-12-12T09:00:00Z",
+    "end": "2026-12-12T12:00:00Z",
     "summary": "G2 vs Natus Vincere",
     "description": "Format: BO3\nStatus: Scheduled",
     "location": "PGL Major Singapore 2026",

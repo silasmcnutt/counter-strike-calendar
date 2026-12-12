@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cs2-match-2401076@counter-strike-calendar
-DTSTAMP:20261211T175915Z
+DTSTAMP:20261212T092456Z
 DTSTART:20261212T020000Z
 DTEND:20261212T050000Z
-SUMMARY:Olympus vs New Legends
-DESCRIPTION:Format: BO3\nStatus: Scheduled
+SUMMARY:Olympus vs New Legends (2-1)
+DESCRIPTION:Format: BO3\nStatus: Completed\nFinal score: Olympus 2 - New Legends 1\nMap scores:\n- Mirage: Olympus 9 - New Legends 13\n- Inferno: Olympus 13 - New Legends 3\n- Ancient: Olympus 13 - New Legends 4
 LOCATION:ESEA Advanced Season 59 North America
 END:VEVENT
 END:VCALENDAR
